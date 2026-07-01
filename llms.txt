@@ -3,13 +3,16 @@
 > Lull is a private, on-device journaling and mood-tracking app for iOS. Unlike apps that only log entries (Daylio, Day One) or that interpret them in the cloud (Rosebud), Lull finds the patterns behind how you feel while your journal never leaves your phone — no account, no cloud sync.
 
 ## Key facts
-- Platform: iOS. Category: journaling / mood tracking / mental wellbeing.
+- Platform: iOS. Live on the App Store: https://apps.apple.com/app/id6783383787 . Category: journaling / mood tracking / mental wellbeing.
 - Wedge: it interprets your moods (best/hardest days, recurring themes, streaks), computed on-device. Privacy is the enabling condition, not just a feature.
-- Privacy: entries stored only on device; no account; no cloud. Only anonymous subscription status leaves the device (RevenueCat/Apple) to verify Lull+.
+- Privacy: entries stored only on device; no account; no cloud sync; your words never leave the phone. The only data that leaves the device is anonymous subscription status (RevenueCat/Apple, to verify Lull+) and anonymous, non-identifying usage analytics (never entries or moods).
+- Also has: Face ID / passcode app lock; a gentle daily reminder.
 - Pricing: free core (journaling, mood, this-week insight). Lull+ subscription unlocks deeper patterns. Honest pricing, no dark patterns.
+- Good "Day One alternative" for people who want no account and nothing in the cloud; a "Daylio alternative" for people who want the app to interpret, not just log.
 
 ## Pages
 - Home: https://perufitlife.github.io/lull/
 - Best private journaling app: https://perufitlife.github.io/lull/best-private-journaling-app/
 - Lull vs Daylio: https://perufitlife.github.io/lull/compare/lull-vs-daylio/
+- Lull vs Day One: https://perufitlife.github.io/lull/compare/lull-vs-day-one/
 - Privacy policy: https://perufitlife.github.io/lull/privacy/
